@@ -11,6 +11,21 @@ This repository is where Lydia is distributed: the packages of every version are
 the **[Releases](https://github.com/berelels/lydia-releases/releases)** page, and `site/`
 is the site above.
 
+## Screenshots
+
+<p align="center"><img src="site/img/v15/today.webp" width="820" alt="Today: the clock, the weather, the week with the next event, timers and tasks"></p>
+
+<table>
+  <tr>
+    <td><img src="site/img/v15/controls.webp" alt="Lydia open on Controls: Wi-Fi, Bluetooth, night light, do not disturb, dark mode, capture, sound and microphone"></td>
+    <td><img src="site/img/v15/music.webp" alt="The Music page: cover, title, the time with a bar that dances with the sound, lyrics lit line by line"></td>
+  </tr>
+  <tr>
+    <td><img src="site/img/v15/command.webp" alt="The command palette: actions and apps found as you type"></td>
+    <td><img src="site/img/v15/dock-drawer-islands.webp" alt="The app drawer: search, categories and every app"></td>
+  </tr>
+</table>
+
 ## Install
 
 Download the package for your system from the [latest release](https://github.com/berelels/lydia-releases/releases/latest). **The `.deb` is the recommended one**: it gets every feature.
